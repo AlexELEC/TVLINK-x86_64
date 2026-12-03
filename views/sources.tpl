@@ -166,7 +166,7 @@
       % ids_bt = f'ubt_{srcName}'
       % ids_lb = f'ulb_{srcName}'
       % updDate = row[7]
-      % updColor = 'black'
+      % updColor = 'green'
       % if updDate.endswith('#'):
         % updDate = updDate.replace('#', '').strip()
         % updColor = 'red'
@@ -280,7 +280,7 @@
       % ids_bt = f'ubt_{srcName}'
       % ids_lb = f'ulb_{srcName}'
       % updDate = row[7]
-      % updColor = 'black'
+      % updColor = 'green'
       % if updDate.endswith('#'):
         % updDate = updDate.replace('#', '').strip()
         % updColor = 'red'
@@ -394,7 +394,7 @@
       % ids_bt = f'ubt_{srcName}'
       % ids_lb = f'ulb_{srcName}'
       % updDate = row[7]
-      % updColor = 'black'
+      % updColor = 'green'
       % if updDate.endswith('#'):
         % updDate = updDate.replace('#', '').strip()
         % updColor = 'red'
@@ -508,7 +508,7 @@
       % ids_bt = f'ubt_{srcName}'
       % ids_lb = f'ulb_{srcName}'
       % updDate = row[7]
-      % updColor = 'black'
+      % updColor = 'green'
       % if updDate.endswith('#'):
         % updDate = updDate.replace('#', '').strip()
         % updColor = 'red'
@@ -649,7 +649,7 @@
       % ids_bt = f'ubt_{srcName}'
       % ids_lb = f'ulb_{srcName}'
       % updDate = row[4]
-      % updColor = 'black'
+      % updColor = 'green'
       % if updDate.endswith('#'):
         % updDate = updDate.replace('#', '').strip()
         % updColor = 'red'

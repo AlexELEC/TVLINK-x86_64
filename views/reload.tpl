@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="/styles/bootstrap-4.3.1.css">
   <link rel="stylesheet" href="/styles/styles.css?v=theme-3" type="text/css">
   <link rel="shortcut icon" href="/styles/favicon.ico">
-  <script src="/styles/jquery.min.js">
+  <script src="/styles/jquery.min.js"></script>
 
   <script>
     $(document).ready(function(){
@@ -31,6 +31,20 @@
       0% { color: rgba(34, 34, 34, 1); }
       50% { color: rgba(34, 34, 34, 0); }
       100% { color: rgba(34, 34, 34, 1); }
+    }
+    html[data-theme="dark"] #blink {
+      -webkit-animation-name: blink-dark;
+      animation-name: blink-dark;
+    }
+    @-webkit-keyframes blink-dark {
+      0% { color: rgba(241, 245, 249, 1); }
+      50% { color: rgba(241, 245, 249, 0); }
+      100% { color: rgba(241, 245, 249, 1); }
+    }
+    @keyframes blink-dark {
+      0% { color: rgba(241, 245, 249, 1); }
+      50% { color: rgba(241, 245, 249, 0); }
+      100% { color: rgba(241, 245, 249, 1); }
     }
   </style>
 

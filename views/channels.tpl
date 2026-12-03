@@ -77,7 +77,7 @@
       <!-- Control -->
       % ids = 'ctl_' + row[0]
       <td>
-        <button class="btn" onClick='server.show_info_modal("{{row[0]}}", "{{row[1]}}")' ><i class="fa fa-info-circle" style="font-size:26px;color:black" ></i></button>
+        <button class="btn" onClick='server.show_info_modal("{{row[0]}}", "{{row[1]}}")' ><i class="fa fa-info-circle" style="font-size:26px;color:gold" ></i></button>
         <button class="btn" onClick="server.show_join_modal('{{ids}}')" ><i class="fa fa-link" style="font-size:26px;color:blue" ></i></button>
         <button class="btn" onClick="server.show_split_modal('{{ids}}')" ><i class="fa fa-chain-broken" style="font-size:26px;color:green" ></i></button>
         <button class="btn" onClick="server.del_channel_button('{{rowID}}')" ><i class="fa fa-trash-o" style="font-size:26px;color:red" ></i></button>

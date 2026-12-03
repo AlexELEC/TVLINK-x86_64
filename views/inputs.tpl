@@ -43,7 +43,7 @@
       </td>
       <!-- Control -->
       <td>
-        <button class="btn" onClick="server.src_channel_info('{{srcName}}', '{{row[0]}}')" ><i class="fa fa-info-circle" style="font-size:26px;color:black" ></i></button>
+        <button class="btn" onClick="server.src_channel_info('{{srcName}}', '{{row[0]}}')" ><i class="fa fa-info-circle" style="font-size:26px;color:gold" ></i></button>
       </td>
       <!-- ID -->
       <td>
